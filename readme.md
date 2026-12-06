@@ -29,7 +29,8 @@ First connect a gamepad, then run `python3 sw_main.py`
 All you have to do is following the given instructions, but here are some details that might help:
 1. Upper left of the main menu decides which Camera ID to use for your lightgun. Test Camera button will show you the live  capture so that you can see if you set the right ID.
   1. Note that if you press the Test Camera button or any of the buttons in step 3 after initial startup or changing the camera id, there will be a long pause to get the camera working.
-2. Lower left of the main menu sets the offset of the line of sight from the center of the dot panel; write the horizontal / vertical distance from the center of the panel in centimeters to X / Y Offset. The center is also marked on the edge of the panel, so you can use those and a ruler to measure the distances. (TODO: image)
+2. Lower left of the main menu sets the offset of the line of sight from the center of the dot panel; write the horizontal / vertical distance from the center of the panel in centimeters to X / Y Offset. The center is also marked on the edge of the panel, so you can use those and a ruler to measure the distances. <img width="983" height="764" alt="offset_explanation" src="https://github.com/user-attachments/assets/c5622ecd-13f9-48e0-9386-15f9712dd4e8" />
+
   1. If you don't have a ruler with centimeter units...Tough luck. You'll need some unit converter.
 3. The right half of the main menu contains three buttons; go through each of those in order. Note that the lower buttons will be disabled if you didn't go through the upper buttons (and generated their respective files).
   1. (Define Screen Plane) Get the screen definer and hold it in a way that the standees without the markers (labeled "Left" & "Right") are flush with the screen you're using AND both markers (those square things on "8" & "11" standees) are visible on the camera. Keep holding it that way and press S on your keyboard.
@@ -50,10 +51,12 @@ The following list gives what changes require what steps to be redone. (Except f
 - If none of the above applies
   - Just Hit Play (Don't forget JoyToKey or whatever you use to map shoulder/trigger button to mouse)
 
-
-
 ## Known Issues & Limitations
 - The aim can be very shaky
 - Cursor movement can be very choppy
 - This does not emulate mouse hardware; only acts like a macro to move your cursor (so compatibility is limited to some PC native games)
 - Only tested on Windows
+
+## Compatible Games (I personally tested)
+- Metro Cop (https://badcomputer0.itch.io/metro-cop)
+- Biocrisis Return 2 the Lab Demo (https://store.steampowered.com/app/1835570/BioCrisis_Return_2_the_Lab/)
