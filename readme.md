@@ -1,6 +1,10 @@
 # Experimental Discount Webcam-based PC Lightgun
 (You also need a gamepad and some paper cutouts)
 
+As this is part of a university graduation project, please do leave some feedback in Issues or drop me a DM in Discord (`xx_henry_xx`)
+
+Also to keep this project AI-Free (as much as I can) all AI-written Issues/Pull Requests/Anything will be ignored
+
 ## Steps
 
 ### 1. Craft the hardwares
