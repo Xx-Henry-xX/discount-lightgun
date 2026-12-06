@@ -26,7 +26,7 @@ aruco_dict = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
 parameters = cv2.aruco.DetectorParameters()
 detector = cv2.aruco.ArucoDetector(aruco_dict, parameters)
 
-marker_size = 0.04 # in m
+marker_size = 0.0375 # in m
 marker_obj = np.zeros((4,3))
 marker_obj[0] = [-marker_size / 2, marker_size / 2, 0]
 marker_obj[1] = [marker_size / 2, marker_size / 2, 0]
