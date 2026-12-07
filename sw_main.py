@@ -165,7 +165,7 @@ class MainMenuFrame(ttk.Frame):
         self.label6 = ttk.Label(self, text="If the position of your\nscreen relative to the\ncamera has changed:", anchor="center")
         self.label6.place(x=320, y=90, width=160, height=90)
 
-        self.label7 = ttk.Label(self, text="If you reattached the gun\nattachment to your\ngamepad:", anchor="center")
+        self.label7 = ttk.Label(self, text="If you reattached the gun\nattachment to your\ngamepad or screen resolution\n has changed:", anchor="center")
         self.label7.place(x=320, y=180, width=160, height=90)
 
         self.label8 = ttk.Label(self, text="If none of the above applies\n(= you have no issues that\nrequire some redos of\nsome processes):", anchor="center")
