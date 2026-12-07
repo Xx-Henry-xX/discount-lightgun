@@ -6,9 +6,7 @@ import cv2
 import numpy as np
 import Geometry3D as g3d
 import pyautogui
-from pygamepad.gamepads import Gamepad
 from threading import Thread, Event
-import inputs
 import os
 import yaml
 
@@ -75,8 +73,6 @@ screen_yaxis = []
 screen_width, screen_height = pyautogui.size()
 ratio_x = []
 ratio_y = []
-
-gamepad = Gamepad()
 
 def lineIntersect3D(PA,PB):
 	# Find intersection point of lines in 3D space, in the least squares sense.
@@ -740,12 +736,8 @@ class DiscountWebcamBasedLightgun(tk.Tk):
 
 
 if __name__ == "__main__":
-    if len(inputs.devices.gamepads) <= 0:
-        showerror(title='Error', message='Gamepad not found\n(Connect one and restart this software)')
-    else:
-        gamepad.listen()
-        app = DiscountWebcamBasedLightgun()
-        app.mainloop()
+    app = DiscountWebcamBasedLightgun()
+    app.mainloop()
 
 stopper_event.set()
 try:
