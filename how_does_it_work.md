@@ -1,5 +1,5 @@
 # How does this work?
-(This document goes only as far as the code I wrote for `main_sw.py` and no more; implementation details of libraries used is outside the scope.)
+(This document goes only as far as the code I wrote for `main_sw.py` and no more; implementation details of libraries used & camera calibration is outside the scope.)
 
 ## Plane Definer
 The plane definer has two ArUco markers placed in a specific way to define a plane, so that when placed on the screen surface, the plane defined by the plane definer has the same plane as the screen.  
